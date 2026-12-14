@@ -51,3 +51,22 @@ let isAuthenticated = true;
 let authenticationStatus = isAuthenticated ? "Authenticated" : "Not authenticated";
 
 console.log("Authentication Status:", authenticationStatus);
+
+let userRole = "Enrolled Member";
+let accessLevel;
+
+switch (userRole) {
+    case "Employee":
+        accessLevel = "access to Dietary Services";
+        break;
+    case "Enrolled Member":
+        accessLevel = "access to Dietary Services and one-on-one interaction with a dietician";
+        break;
+    case "Subscriber":
+        accessLevel = "partial access to facilitate Dietary Services only";
+        break;
+    default:
+        accessLevel = "You need to enroll or at least subscribe first to avail this facility";
+}
+
+console.log(`${userRole}: ${accessLevel}`);
